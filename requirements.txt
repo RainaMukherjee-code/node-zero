@@ -1,0 +1,4 @@
+# Milestone 1 (01_healthcheck.py) uses only the Python standard library.
+# Milestones 2 and 3 use PyTorch, which is preinstalled on RunPod / Lambda
+# PyTorch templates. If you need it on a bare pod:
+torch>=2.0
